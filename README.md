@@ -1,2 +1,3 @@
-# HC05_Master_Slave_Car
-This repository contains code and diagram for Arduino Bluetooth Car using HC05 Master Slave Transmitter receiver
+# How this Works
+
+Car_Receiver_HC05_Slave.ino is for ESP32 arduino and controller is for Joystick
